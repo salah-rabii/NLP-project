@@ -1,0 +1,92 @@
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# Datasets
+# ==============================
+data/
+
+# ==============================
+# Trained models and artifacts
+# ==============================
+saved_models/
+**/saved_models/
+
+*.joblib
+*.pkl
+*.pickle
+*.model
+*.bin
+*.safetensors
+*.h5
+*.keras
+*.pt
+*.pth
+
+# ==============================
+# Pretrained embeddings
+# ==============================
+gensim-data/
+**/gensim-data/
+
+*.vec
+*.vectors
+*.kv
+
+# ==============================
+# Transformer checkpoints
+# ==============================
+**/checkpoint-*/
+**/xlm-roberta-base/
+
+# ==============================
+# Logs and outputs
+# ==============================
+logs/
+*.log
+runs/
+outputs/
+wandb/
+
+# ==============================
+# Environment variables / secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# macOS
+# ==============================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ==============================
+# IDE
+# ==============================
+.vscode/
+.idea/
