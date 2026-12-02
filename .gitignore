@@ -90,3 +90,7 @@ wandb/
 # ==============================
 .vscode/
 .idea/
+
+
+
+transformers_approach/xlm_roberta_base_eng_Latn/
