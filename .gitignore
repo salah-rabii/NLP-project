@@ -94,3 +94,15 @@ wandb/
 
 
 transformers_approach/xlm_roberta_base_eng_Latn/
+transformers_approach/*.zip
+*.zip
+
+# ==============================
+# RAG artifacts & generated app
+# ==============================
+rag_artifacts/
+**/rag_artifacts/
+*.index
+app.py
+**/app.py
+cloudflared
