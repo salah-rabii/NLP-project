@@ -16,8 +16,11 @@ The project also contains traditional machine-learning baselines, LSTM experimen
 | GloVe + Logistic Regression | English | 83.33% | 82.96% |
 | Word2Vec + Linear SVM | English | 82.84% | 82.23% |
 | FastText + Linear SVM | English | 81.37% | 77.22% |
+| GloVe + LSTM | English | 74.02% | 72.45% |
 | BoW + Linear SVM | English | 72.55% | 70.03% |
 | TF-IDF + Linear SVM | English | 71.57% | 67.73% |
+| Word2Vec + LSTM | English | 67.65% | 66.40% |
+| FastText + LSTM | English | 62.25% | 59.26% |
 | RAG (Qwen2.5-0.5B-Instruct) | 6 languages | 35.87% | 26.77% |
 
 The XLM-RoBERTa result is measured on **1,224 held-out articles** (204 per language). The English baseline scores are measured on the 204-article English test split. The RAG score is the mean of the six per-language test results.
@@ -187,7 +190,15 @@ The `deep_learning_approach/LSTM/` notebooks replace the linear classifiers with
 - Early stopping with patience 4 on validation macro F1
 - Gradient clipping at norm 1.0
 
-The notebooks compute training/validation loss curves, validation macro-F1 curves, confusion matrices, classification reports, and a `predict_article` helper for new text. A consolidated metrics file was not persisted for these experiments, so they are not included in the summary results table.
+The notebooks compute training/validation loss curves, validation macro-F1 curves, confusion matrices, classification reports, and a `predict_article` helper for new text. Final results on the 204-article English test split are:
+
+| Embedding | Best validation macro F1 | Test accuracy | Test precision | Test recall | Test macro F1 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Word2Vec | 73.53% | 67.65% | 70.44% | 65.38% | 66.40% |
+| GloVe | 76.64% | **74.02%** | **74.28%** | **72.18%** | **72.45%** |
+| FastText | 67.29% | 62.25% | 60.30% | 59.57% | 59.26% |
+
+Word2Vec selected epoch 12 and stopped at epoch 16, GloVe selected epoch 8 and stopped at epoch 12, and FastText selected epoch 6 and stopped at epoch 10.
 
 ### 3. XLM-RoBERTa (main model)
 
