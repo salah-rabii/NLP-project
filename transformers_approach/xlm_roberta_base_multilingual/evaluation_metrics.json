@@ -1,0 +1,110 @@
+{
+  "model_name": "FacebookAI/xlm-roberta-base",
+  "dataset_name": "Davlan/sib200",
+  "languages": {
+    "English": "eng_Latn",
+    "French": "fra_Latn",
+    "Spanish": "spa_Latn",
+    "Italian": "ita_Latn",
+    "Arabic": "arb_Arab",
+    "Darija": "ary_Arab"
+  },
+  "max_length": 256,
+  "num_labels": 7,
+  "categories": [
+    "entertainment",
+    "geography",
+    "health",
+    "politics",
+    "science/technology",
+    "sports",
+    "travel"
+  ],
+  "hyperparameters": {
+    "batch_size": 8,
+    "gradient_accumulation_steps": 1,
+    "effective_batch_size": 8,
+    "num_epochs": 3,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "early_stopping_patience": 2,
+    "bf16": true,
+    "fp16": false
+  },
+  "training_time_seconds": 674.7346295530001,
+  "test_inference_time_seconds": 6.559298750999915,
+  "test_inference_ms_per_sample": 5.358904208333264,
+  "best_validation_metric": 0.8016478290162871,
+  "best_checkpoint": "xlm_roberta_sib200_multilingual/checkpoints/checkpoint-1052",
+  "validation_metrics": {
+    "accuracy": 0.8063973063973064,
+    "precision_macro": 0.8223118940443485,
+    "recall_macro": 0.7929100529100529,
+    "macro_f1": 0.8016478290162871,
+    "loss": 0.9627211093902588
+  },
+  "test_metrics": {
+    "accuracy": 0.8782679738562091,
+    "precision_macro": 0.8809691669634946,
+    "recall_macro": 0.8690155535898569,
+    "macro_f1": 0.874046002780067,
+    "loss": 0.5730915665626526
+  },
+  "per_language_test_metrics": {
+    "eng_Latn": {
+      "language": "English",
+      "lang_code": "eng_Latn",
+      "num_samples": 204,
+      "accuracy": 0.8921568627450981,
+      "precision_macro": 0.8934701696770662,
+      "recall_macro": 0.87927512631847,
+      "macro_f1": 0.8836650287081648
+    },
+    "fra_Latn": {
+      "language": "French",
+      "lang_code": "fra_Latn",
+      "num_samples": 204,
+      "accuracy": 0.8725490196078431,
+      "precision_macro": 0.8809925358128504,
+      "recall_macro": 0.8708695535630521,
+      "macro_f1": 0.8742810031444128
+    },
+    "spa_Latn": {
+      "language": "Spanish",
+      "lang_code": "spa_Latn",
+      "num_samples": 204,
+      "accuracy": 0.8774509803921569,
+      "precision_macro": 0.8706453750331302,
+      "recall_macro": 0.8806661707745299,
+      "macro_f1": 0.8737355796090628
+    },
+    "ita_Latn": {
+      "language": "Italian",
+      "lang_code": "ita_Latn",
+      "num_samples": 204,
+      "accuracy": 0.8823529411764706,
+      "precision_macro": 0.8837797336229392,
+      "recall_macro": 0.8801781861069787,
+      "macro_f1": 0.8811391397241831
+    },
+    "arb_Arab": {
+      "language": "Arabic",
+      "lang_code": "arb_Arab",
+      "num_samples": 204,
+      "accuracy": 0.9019607843137255,
+      "precision_macro": 0.9222788329022634,
+      "recall_macro": 0.882715411523461,
+      "macro_f1": 0.8991004644175806
+    },
+    "ary_Arab": {
+      "language": "Darija",
+      "lang_code": "ary_Arab",
+      "num_samples": 204,
+      "accuracy": 0.8431372549019608,
+      "precision_macro": 0.8503137353282438,
+      "recall_macro": 0.8203888732526503,
+      "macro_f1": 0.8321297219507952
+    }
+  }
+}

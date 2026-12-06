@@ -1,0 +1,8 @@
+,entertainment,geography,health,politics,science/technology,sports,travel
+entertainment,87,0,0,0,20,0,7
+geography,0,91,0,1,8,0,2
+health,1,0,110,1,12,5,3
+politics,0,6,0,168,0,2,4
+science/technology,5,2,0,3,276,0,20
+sports,8,2,4,0,0,132,4
+travel,18,2,0,0,3,6,211

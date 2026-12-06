@@ -106,3 +106,20 @@ rag_artifacts/
 app.py
 **/app.py
 cloudflared
+
+
+
+# ==============================
+# Streamlit secrets (keep config.toml)
+# ==============================
+.streamlit/secrets.toml
+.streamlit/cache/
+
+# ==============================
+# Trained transformer artifacts
+# Keep small reports; never commit weights/tokenizers
+# ==============================
+transformers_approach/xlm_roberta_base_multilingual/model/
+**/tokenizer.json
+**/sentencepiece.bpe.model
+**/special_tokens_map.json

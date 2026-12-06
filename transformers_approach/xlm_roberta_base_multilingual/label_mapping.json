@@ -1,0 +1,29 @@
+{
+  "categories": [
+    "entertainment",
+    "geography",
+    "health",
+    "politics",
+    "science/technology",
+    "sports",
+    "travel"
+  ],
+  "label2id": {
+    "entertainment": 0,
+    "geography": 1,
+    "health": 2,
+    "politics": 3,
+    "science/technology": 4,
+    "sports": 5,
+    "travel": 6
+  },
+  "id2label": {
+    "0": "entertainment",
+    "1": "geography",
+    "2": "health",
+    "3": "politics",
+    "4": "science/technology",
+    "5": "sports",
+    "6": "travel"
+  }
+}
